@@ -64,7 +64,7 @@ fun MainAppScaffold(viewModel: PeriodCareViewModel) {
             testTag = "nav_mutual_aid"
         ),
         NavigationItemData(
-            title = "Period Tracker",
+            title = "Menstruation Tracker",
             filledIcon = Icons.Filled.CalendarMonth,
             outlinedIcon = Icons.Outlined.CalendarMonth,
             testTag = "nav_tracker"
