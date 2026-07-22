@@ -52,7 +52,7 @@ fun MainAppScaffold(viewModel: PeriodCareViewModel) {
 
     val navItems = listOf(
         NavigationItemData(
-            title = "Explore Area",
+            title = "Explore Areas",
             filledIcon = Icons.Filled.Dashboard,
             outlinedIcon = Icons.Outlined.Dashboard,
             testTag = "nav_dashboard"
