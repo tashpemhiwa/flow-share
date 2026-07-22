@@ -58,7 +58,7 @@ fun MainAppScaffold(viewModel: PeriodCareViewModel) {
             testTag = "nav_dashboard"
         ),
         NavigationItemData(
-            title = "Mutual Aid",
+            title = "Help Each Other",
             filledIcon = Icons.Filled.Favorite,
             outlinedIcon = Icons.Outlined.FavoriteBorder,
             testTag = "nav_mutual_aid"
